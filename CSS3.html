@@ -1,0 +1,158 @@
+Got it ✅ — I’ll create a complete, runnable HTML + CSS3 example of a responsive webpage that uses:
+
+Multiple columns (column-count, column-gap)
+Custom fonts (Google Fonts)
+CSS animations (@keyframes)
+CSS transformations (transform)
+Responsive design (media queries)
+
+
+Code: Responsive Webpage with CSS3 Features
+Html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive CSS3 Webpage</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(45deg, #4CAF50, #2E8B57);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            background: #333;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        nav a:hover {
+            background: #4CAF50;
+            transform: scale(1.1);
+        }
+
+        /* Main Content with Multiple Columns */
+        main {
+            padding: 20px;
+            column-count: 3;
+            column-gap: 30px;
+        }
+
+        main p {
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        /* Card with Transformation */
+        .card {
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            break-inside: avoid; /* Prevent breaking inside columns */
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            main {
+                column-count: 2;
+            }
+        }
+
+        @media (max-width: 600px) {
+            main {
+                column-count: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Responsive CSS3 Webpage</h1>
+        <p>Using Multiple Columns, Fonts, Animation & Transformation</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <div class="card">
+            <h2>Column Layout</h2>
+            <p>This section demonstrates the use of CSS3 multiple columns. The text and cards are automatically arranged into columns depending on the screen size.</p>
+        </div>
+
+        <div class="card">
+            <h2>Custom Fonts</h2>
+            <p>We are using the 'Poppins' font from Google Fonts to give the webpage a modern and clean look.</p>
+        </div>
+
+        <div class="card">
+            <h2>Animations</h2>
+            <p>The header fades in smoothly using a CSS3 animation defined with @keyframes.</p>
+        </div>
+
+        <div class="card">
+            <h2>Transformations</h2>
+            <p>Hover over the navigation links or cards to see scaling and translation effects using CSS3 transform.</p>
+        </div>
+
+        <div class="card">
+            <h2>Responsive Design</h2>
+            <p>Resize the browser window to see the number of columns adjust automatically using media queries.</p>
+        </div>
+    </main>
+
+</body>
+</html>
+
+
+
+
